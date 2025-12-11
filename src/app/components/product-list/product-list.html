@@ -1,0 +1,19 @@
+<section class="products-section">
+  <h2>Products</h2>
+
+  <div class="products-grid">
+    <div class="product-card" *ngFor="let product of products">
+
+      <div class="image-box">
+        <img [src]="product.image" [alt]="product.name" class="product-img" />
+      </div>
+
+      <h3>{{ product.name }}</h3>
+      <p class="price">{{ product.price | currency }}</p>
+
+      <a class="btn" [routerLink]="['/products', product.id]">
+        View Details
+      </a>
+    </div>
+  </div>
+</section>

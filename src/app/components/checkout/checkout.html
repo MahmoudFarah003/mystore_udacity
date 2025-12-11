@@ -1,0 +1,34 @@
+<h2>Checkout</h2>
+
+<form (ngSubmit)="placeOrder()" #form="ngForm">
+
+  <label>Full Name</label>
+  <input
+    type="text"
+    name="name"
+    [(ngModel)]="customer.name"
+    required
+  />
+
+  <label>Address</label>
+  <input
+    type="text"
+    name="address"
+    [(ngModel)]="customer.address"
+    required
+  />
+
+  <label>Card Number</label>
+  <input
+    type="text"
+    name="card"
+    [(ngModel)]="customer.card"
+    required
+    minlength="3"
+  />
+
+  <button type="submit" [disabled]="form.invalid">
+    Place Order
+  </button>
+
+</form>

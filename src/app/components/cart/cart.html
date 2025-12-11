@@ -1,0 +1,26 @@
+<h2>Your Cart</h2>
+
+<p *ngIf="items.length === 0">Cart is empty</p>
+
+<div *ngFor="let item of items" class="cart-item">
+  <img [src]="item.image" />
+
+  <div class="info">
+    <strong>{{ item.name }}</strong>
+    <p>{{ item.price | currency }} × {{ item.quantity }}</p>
+  </div>
+
+  <button class="remove" (click)="remove(item.id)">Remove</button>
+</div>
+
+<div class="cart-footer" *ngIf="items.length">
+  <h3>Total: {{ total | currency }}</h3>
+
+  <div class="actions">
+    <button class="clear" (click)="clear()">Clear Cart</button>
+
+    <button class="checkout" routerLink="/checkout" *ngIf="items.length">
+      Proceed to Checkout
+    </button>
+  </div>
+</div>

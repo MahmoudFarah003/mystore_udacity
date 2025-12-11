@@ -1,0 +1,17 @@
+.back-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 20px;
+
+  background-color: #2563eb; /* أزرق */
+  color: white;
+  text-decoration: none;
+
+  border-radius: 6px;
+  font-weight: bold;
+  transition: background 0.2s ease;
+}
+
+.back-btn:hover {
+  background-color: #1e40af;
+}

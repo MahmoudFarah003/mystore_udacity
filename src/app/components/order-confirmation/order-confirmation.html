@@ -1,0 +1,15 @@
+<div class="confirmation-container">
+  <h2>Order Confirmed!</h2>
+
+  <p class="thanks">
+    Thank you, <strong>{{ name }}</strong>
+  </p>
+
+  <p class="total">
+    Your order total is <strong>{{ total | currency }}</strong>
+  </p>
+<button class="back-btn" (click)="goBack()">
+  Back to Store
+</button>
+
+</div>
